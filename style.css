@@ -1,0 +1,77 @@
+*{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      color: black;
+      
+    }
+    body {
+      background-color: lightblue;
+    }
+    .container{
+      border: 1px solid gray;
+      width: 700px;
+      margin: 10% auto;
+      align-items: center;
+      color: white;
+      background-color: rgb(24, 48, 71);
+      border-radius: 15px;
+
+    }
+    select{
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      margin: 30px auto;
+      margin-bottom: 40px;
+      justify-content: center;
+      align-items: center;
+      border-radius: 15px; 
+      padding: 10px; 
+    }
+    .country-card{
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      margin: auto;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      width: 60%;
+      margin-bottom: 50px;
+    }
+    .country-input, h3, span{
+      color: whitesmoke;
+      margin-top: 5px;
+      
+    } 
+    .country-card img {
+      width: 140px;
+      height: 100px;
+      margin-top: 10px;
+      border-radius: 10px;
+      box-shadow: 1px 1px 20px 1px rgb(78, 78, 78);
+    }
+    
+    input, button{
+      text-align: center;
+      margin: 40px auto;
+      display: flex;
+      
+    }
+    input{
+      padding: 10px;
+    }
+    button{
+      margin-top: 50px;
+      padding: 10px;
+      background-color: green;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s all
+    }
+    button:hover{
+      background-color: greenyellow;
+      color: black;
+    }
